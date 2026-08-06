@@ -1,3 +1,4 @@
 Hello Git!
 Added line 2
 Adding this from Feature-1 branch
+making some changes
